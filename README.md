@@ -17,5 +17,25 @@ Sometimes, you need more than points and goal difference across all games and ne
 ## Data
 Dataset link: https://football-data.co.uk/englandm.php
 
+## How to run
+1. Clone the repo:
+   ```
+   git clone https://github.com/ArcticWombat1568/Prem-Elo-and-Match-Predictor.git
+   cd Prem-Elo-and-Match-Predictor
+   ```
+2. Install the dependencies:
+   ```
+   pip install -r requirements.txt
+   ```
+3. Start Jupyter and open the notebook:
+   ```
+   jupyter notebook main.ipynb
+   ```
+4. Run all cells from top to bottom (Kernel → Restart & Run All).
+
+The CSV files must stay in the same folder as `main.ipynb` (or update the file paths in the notebook if you move them into a `data/` folder).
+
+
+
 ## Authors
 Evan Berlinski and Logan Gisondi, CS 250 Final Project
